@@ -5,13 +5,13 @@
 class WebResearcherMcp < Formula
   desc "Search the web and primary sources, read pages behind your logins, verify citations. Runs locally."
   homepage "https://github.com/zoharbabin/web-researcher-mcp"
-  version "1.51.0"
+  version "1.51.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.51.0/web-researcher-mcp_1.51.0_darwin_amd64.tar.gz"
-      sha256 "e55dc4d041757b3b2b4a10c332d6214be5299a957128b44f7bf8ebf9e1ac9120"
+      url "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.51.1/web-researcher-mcp_1.51.1_darwin_amd64.tar.gz"
+      sha256 "62be6b4dc8191c403c40abb26d2c83aeccd52d27091a23dd3ad46ca151dfcf7c"
 
       define_method(:install) do
         bin.install "web-researcher-mcp"
@@ -19,8 +19,8 @@ class WebResearcherMcp < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.51.0/web-researcher-mcp_1.51.0_darwin_arm64.tar.gz"
-      sha256 "3a84e9e814730746def4f76eb8e5d5ced66c7bd0cb70951d56a9dad2265f8b6d"
+      url "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.51.1/web-researcher-mcp_1.51.1_darwin_arm64.tar.gz"
+      sha256 "a9d6af5502351594c8cf848bd6dd73f35a2b8cdb0d636caeab86304d6f30d8ea"
 
       define_method(:install) do
         bin.install "web-researcher-mcp"
@@ -31,16 +31,16 @@ class WebResearcherMcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.51.0/web-researcher-mcp_1.51.0_linux_amd64.tar.gz"
-      sha256 "9ea50dcdcf44608debb066b9778d18a5e1a051aaaec81ff99da337a8bd4b1721"
+      url "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.51.1/web-researcher-mcp_1.51.1_linux_amd64.tar.gz"
+      sha256 "a3fec2c36e46b712683ed1e3313055ce4e69eb16c15784f1269f8c62803d3182"
       define_method(:install) do
         bin.install "web-researcher-mcp"
         (share/"web-researcher-mcp/lenses").install Dir["lenses/*"] if Dir.exist?("lenses")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.51.0/web-researcher-mcp_1.51.0_linux_arm64.tar.gz"
-      sha256 "6770eec007c46239eea3fc727baa4604e2dcbbfc20ce8a3454a770b42c97e3a6"
+      url "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.51.1/web-researcher-mcp_1.51.1_linux_arm64.tar.gz"
+      sha256 "ad6e7a005e7830fca04f1130e4272df20cd06decf5b663d089801836ad2028b9"
       define_method(:install) do
         bin.install "web-researcher-mcp"
         (share/"web-researcher-mcp/lenses").install Dir["lenses/*"] if Dir.exist?("lenses")
